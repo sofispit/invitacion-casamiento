@@ -187,19 +187,21 @@
     btn.disabled = true;
     btn.textContent = "Enviando…";
     try {
-      await fetch(SHEET_URL, {
+      const respuesta = await fetch(SHEET_URL, {
         method: "POST",
-        mode: "no-cors",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(datos)
       });
+      const resultado = await respuesta.json();
+      if (!resultado.ok) throw new Error(resultado.error || "El servidor no guardó la respuesta");
+
       estado.textContent = "¡Gracias! Recibimos tu confirmación.";
       form.reset();
       contenedor.innerHTML = "";
       agregarPersona(false);
     } catch (err) {
       console.error(err);
-      estado.textContent = "No se pudo enviar. Probá de nuevo o escribinos por WhatsApp.";
+      estado.textContent = "No se pudo enviar la confirmación. Probá de nuevo o escribinos por WhatsApp.";
     } finally {
       btn.disabled = false;
       btn.textContent = "Confirmar";
