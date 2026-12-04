@@ -336,7 +336,9 @@ input[type="radio"] { accent-color: var(--naranja); width: 18px; height: 18px; }
   padding: 3rem 1.6rem;
 }
 .cierre::before { content: ""; position: absolute; inset: 0; background: rgba(253,250,243,.35); }
-.lineal { position: relative; width: 78%; height: auto; }
+.lineal { position: relative; width: 78%; height: auto; display: block; }
+/* Nombres "Uriel y Sofía" en verde, igual que el resto del SVG */
+.lineal text, .lineal tspan {fill: #304736;}
 
 /* ============ FOOTER ============ */
 .footer {
