@@ -28,10 +28,10 @@ const INVITADOS = {
   "FAM-TIA-FABI":      { nombre: "Tía Fabi y Tomi",           civil: true,  iglesia: false, aporte: true },
   "FAM-RODRIGUEZ":     { nombre: "Familia Rodriguez",         civil: true,  iglesia: false, aporte: true },
   "FAM-BARBIERI":      { nombre: "Familia Barbieri",          civil: true,  iglesia: false, aporte: true },
-  "FAM-BARBIERI":      { nombre: "Carlos e Irene",            civil: true,  iglesia: false, aporte: true },
-  "FAM-BARBIERI":      { nombre: "Lucho y Maitena",           civil: true,  iglesia: false, aporte: true },
+  "FAM-BARBIERI-CARLOS": { nombre: "Carlos e Irene",          civil: true,  iglesia: false, aporte: true },
+  "FAM-BARBIERI-LUCHO":{ nombre: "Lucho y Maitena",           civil: true,  iglesia: false, aporte: true },
   "FAM-LOZANO":        { nombre: "Familia Lozano",            civil: true,  iglesia: false, aporte: true },
-  "FAM-LOZANO":        { nombre: "Adonai",                    civil: true,  iglesia: false, aporte: true },   
+  "FAM-LOZANO-ADONAI": { nombre: "Adonai",                    civil: true,  iglesia: false, aporte: true },   
   "FAM-EVA":           { nombre: "Eva",                       civil: true,  iglesia: false, aporte: true },
   "FAM-KUHN":          { nombre: "Familia Kuhn",              civil: true,  iglesia: false, aporte: true },
 
