@@ -15,10 +15,11 @@ const INVITADOS = {
 
   // ---------- Familia directa de Sofía (sin aporte) ----------
   "FAM-SPITZMAUL":     { nombre: "Familia Spitzmaul",         civil: true,  iglesia: true,  aporte: false },
-  "FAM-ABUELOS":       { nombre: "Ernesto y Silvia",          civil: true, iglesia: false, aporte: false },
+  "FAM-ABUELOS":       { nombre: "Ernesto y Silvia",          civil: true, iglesia: false, aporte: false  },
 
   // ---------- Familia Uriel (con aporte) ----------
-  "FAM-SPITZMAUL-WALTER": { nombre: "Familia Spitzmaul",      civil: true, iglesia: false, aporte: true },
+  "FAM-SPITZMAUL-WALTER": { nombre: "Familia Spitzmaul",      civil: true, iglesia: false, aporte: true   },
+  "FAM-SPITZMAUL-ROCHI": { nombre: "Rochi Echevarria",        civil: true, iglesia: false, aporte: true   },
   "FAM-TIA-NEGRA":     { nombre: "Tía Negra",                 civil: true,  iglesia: false, aporte: true },
   "FAM-RAYA":          { nombre: "Familia Raya",              civil: true,  iglesia: false, aporte: true },
   "FAM-TIO-POCHO":     { nombre: "Pocho Raya",                civil: true,  iglesia: false, aporte: true },
@@ -30,6 +31,7 @@ const INVITADOS = {
   "FAM-BARBIERI":      { nombre: "Familia Barbieri",          civil: true,  iglesia: false, aporte: true },
   "FAM-BARBIERI-CARLOS": { nombre: "Carlos e Irene",          civil: true,  iglesia: false, aporte: true },
   "FAM-BARBIERI-LUCHO":{ nombre: "Lucho y Maitena",           civil: true,  iglesia: false, aporte: true },
+  "FAM-BARBIERI-GLADYS":{ nombre: "Gladys Barbieri",          civil: true,  iglesia: false, aporte: true },
   "FAM-LOZANO":        { nombre: "Familia Lozano",            civil: true,  iglesia: false, aporte: true },
   "FAM-LOZANO-ADONAI": { nombre: "Adonai",                    civil: true,  iglesia: false, aporte: true },   
   "FAM-EVA":           { nombre: "Eva",                       civil: true,  iglesia: false, aporte: true },
