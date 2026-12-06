@@ -58,6 +58,7 @@
   const hoja = $("#hoja");
 
   const vista = $(".s1-vista");
+  const pistaDesliz = $(".pista-desliz");
 
   const actualizarHoja = () => {
     const rect = s1.getBoundingClientRect();
@@ -82,6 +83,7 @@
     const progreso = Math.min(Math.max(-rect.top / recorrido, 0), 1);
     const sube = Math.min(progreso / 0.45, 1);        // la hoja termina de subir al 45 %; el resto es para apreciarla
     hoja.style.transform = `translateY(${(1 - sube) * 98}%)`;
+    pistaDesliz.classList.toggle("oculto", progreso > 0.02);
   };
   window.addEventListener("scroll", actualizarHoja, { passive: true });
   window.addEventListener("resize", actualizarHoja);
