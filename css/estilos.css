@@ -89,15 +89,21 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
   transition: opacity .5s ease, transform .6s ease;
 }
 .hero-hint {
-  position: absolute; left: 0; right: 0; top: 69%;
+  position: absolute; left: 50%; top: 72%;
+  transform: translateX(-50%);
+  width: max-content;
+  padding: .7rem 1.3rem;
+  border: 1px solid var(--crema);
+  border-radius: 999px;
+  background: rgba(61,34,25,.75);
   text-align: center;
-  font-family: var(--f-mono); font-size: .7rem; letter-spacing: .25em; text-transform: uppercase;
+  font-family: var(--f-mono); font-size: .9rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase;
   color: var(--crema);
-  animation: parpadeo 2.4s ease-in-out infinite;
+  animation: latido 1.8s ease-in-out infinite;
 }
 .hero.abierto .sello { opacity: 0; transform: translate(-50%, -50%) scale(1.25); }
 .hero.abierto .hero-texto, .hero.abierto .hero-hint { opacity: 0; }
-@keyframes parpadeo { 0%,100% { opacity: .4; } 50% { opacity: .95; } }
+@keyframes latido { 0%,100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.06); } }
 
 /* ============ BOTONES ============ */
 .btn, .btn-sec {
@@ -183,6 +189,30 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
   text-align: center;
   font-family: var(--f-mono); font-size: 6.25cqw; letter-spacing: .04em;
   color: var(--marron);
+}
+
+/* Pista para deslizar: aparece al abrir el sobre y se apaga sola después de unos segundos */
+.pista-desliz {
+  position: absolute; left: 50%; bottom: 2.2%; z-index: 6;
+  transform: translateX(-50%);
+  width: max-content;
+  padding: .6rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(61,34,25,.8);
+  border: 1px solid var(--crema);
+  color: var(--crema);
+  font-family: var(--f-mono); font-size: .8rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
+  opacity: 0;
+}
+/* Arranca cuando se abre el sobre (no antes, mientras el sobre todavía tapa todo) */
+.hero.abierto ~ .home .pista-desliz { animation: aparece-y-apaga 9s ease forwards; }
+.pista-desliz span { display: inline-block; margin-left: .3rem; animation: rebote 1.2s ease-in-out infinite; }
+@keyframes rebote { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+@keyframes aparece-y-apaga {
+  0%   { opacity: 0; }
+  8%   { opacity: 1; }
+  70%  { opacity: 1; }
+  100% { opacity: 0; }
 }
 
 /* ============ FRASES (granada / naranja) ============ */
@@ -373,3 +403,6 @@ input[type="radio"] { accent-color: var(--naranja); width: 18px; height: 18px; }
   .hero, .sello, .hero-texto { transition: none !important; }
   .hero-hint { animation: none; }
 }
+
+/* Pista de desliz: se oculta al empezar a bajar (la marca app.js) */
+.hero.abierto ~ .home .pista-desliz.oculto { animation: none; opacity: 0; }
