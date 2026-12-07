@@ -187,7 +187,7 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
 
 /* Pista para deslizar: aparece al abrir el sobre y se apaga sola después de unos segundos */
 .pista-desliz {
-  position: absolute; left: 50%; bottom: 16%; z-index: 6;
+  position: absolute; left: 50%; bottom: 12%; z-index: 6;
   transform: translateX(-50%);
   width: max-content;
   padding: .75rem 1.1rem;
