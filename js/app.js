@@ -83,7 +83,8 @@
     const progreso = Math.min(Math.max(-rect.top / recorrido, 0), 1);
     const sube = Math.min(progreso / 0.45, 1);        // la hoja termina de subir al 45 %; el resto es para apreciarla
     hoja.style.transform = `translateY(${(1 - sube) * 98}%)`;
-    pistaDesliz.classList.toggle("oculto", progreso > 0.02);
+    // La pista se queda mientras se recorre la sección 1 y se oculta al entrar la sección 2
+    pistaDesliz.classList.toggle("oculto", rect.bottom < window.innerHeight);
   };
   window.addEventListener("scroll", actualizarHoja, { passive: true });
   window.addEventListener("resize", actualizarHoja);
