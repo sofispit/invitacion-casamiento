@@ -77,7 +77,7 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
 .hero-texto {
   position: absolute; left: 0; right: 0; top: 15%;
   text-align: center; color: var(--crema);
-  transition: opacity .4s ease;
+  transition: opacity .6s ease;
 }
 .para { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .3em; text-transform: uppercase; opacity: .85; }
 .para-nombre { font-family: var(--f-titulo); font-size: 2.6rem; line-height: 1.1; margin-top: .4rem; padding: 0 1rem; }
@@ -187,7 +187,7 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
 
 /* Pista para deslizar: aparece al abrir el sobre y se apaga sola después de unos segundos */
 .pista-desliz {
-  position: absolute; left: 50%; bottom: 9%; z-index: 6;
+  position: absolute; left: 50%; bottom: 16%; z-index: 6;
   transform: translateX(-50%);
   width: max-content;
   padding: .75rem 1.1rem;
@@ -200,8 +200,7 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
   transition: opacity .4s ease;
 }
 /* Arranca cuando se abre el sobre (no antes, mientras el sobre todavía tapa todo) */
-.hero.abierto ~ .home .pista-desliz { animation: aparece .8s ease forwards; }
-@keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
+.pista-desliz.visible { opacity: 1; }
 .pista-desliz span { display: inline-block; margin-left: .3rem; animation: rebote 1.2s ease-in-out infinite; }
 @keyframes rebote { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
 @keyframes aparece-y-apaga {
@@ -401,4 +400,4 @@ input[type="radio"] { accent-color: var(--naranja); width: 18px; height: 18px; }
 }
 
 /* Pista de desliz: se oculta al empezar a bajar (la marca app.js) */
-.hero.abierto ~ .home .pista-desliz.oculto { animation: none; opacity: 0; }
+
