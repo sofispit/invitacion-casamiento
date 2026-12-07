@@ -187,7 +187,7 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
 
 /* Pista para deslizar: aparece al abrir el sobre y se apaga sola después de unos segundos */
 .pista-desliz {
-  position: absolute; left: 50%; bottom: 2.2%; z-index: 6;
+  position: absolute; left: 50%; bottom: 9%; z-index: 6;
   transform: translateX(-50%);
   width: max-content;
   padding: .75rem 1.1rem;
@@ -197,9 +197,11 @@ h3 { font-family: var(--f-mono); font-weight: 300; font-size: .85rem; line-heigh
   color: var(--crema);
   font-family: var(--f-mono); font-size: .88rem; letter-spacing: .04em;
   opacity: 0;
+  transition: opacity .4s ease;
 }
 /* Arranca cuando se abre el sobre (no antes, mientras el sobre todavía tapa todo) */
-.hero.abierto ~ .home .pista-desliz { animation: aparece-y-apaga 9s ease forwards; }
+.hero.abierto ~ .home .pista-desliz { animation: aparece .8s ease forwards; }
+@keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
 .pista-desliz span { display: inline-block; margin-left: .3rem; animation: rebote 1.2s ease-in-out infinite; }
 @keyframes rebote { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
 @keyframes aparece-y-apaga {
