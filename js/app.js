@@ -25,6 +25,9 @@
     console.warn("Grupo no encontrado:", codigo);
   }
 
+  // Invitación personal (la persona escribe solo su nombre): se marca en invitados.js con individual: true
+  const esIndividual = invitado.individual === true;
+
   $("#hero-nombre").textContent = invitado.nombre;
   $("#grupo").value = codigo;
 
@@ -34,6 +37,8 @@
 
   // Formulario: preguntas según invitación
   $("#campo-civil").hidden = !invitado.civil;
+  $("#campo-grupo").hidden = esIndividual;
+  $("#campo-individual").hidden = !esIndividual;
 
   // Tarjeta: solo para quienes corresponde el aporte
   $("#tarjeta").hidden = !invitado.aporte;
@@ -161,9 +166,9 @@
       return;
     }
 
-    const asistentes = $$("input[name='asistente']", form)
-      .map((i) => i.value.trim())
-      .filter(Boolean);
+    const asistentes = esIndividual
+      ? [$("#nombre-individual").value.trim()].filter(Boolean)
+      : $$("input[name='asistente']", form).map((i) => i.value.trim()).filter(Boolean);
 
     if (form.asiste.value === "si" && asistentes.length === 0) {
       estado.textContent = "Anotá el nombre de quienes asisten.";
