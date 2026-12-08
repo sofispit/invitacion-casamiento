@@ -231,11 +231,16 @@
           <label class="mono"><input type="radio" name="civil" value="no"> No</label>
         </fieldset>
 
-        <fieldset class="campo">
+        <fieldset class="campo" id="campo-grupo">
           <legend class="shafarik">¿Quiénes asisten? (nombre completo)</legend>
           <p class="ayuda mono">Anotá a todos los que van, incluyéndote a vos y a tu familia.</p>
           <div id="acompanantes"></div>
           <button type="button" class="btn-sec mono" id="agregar-acomp">+ agregar persona</button>
+        </fieldset>
+
+        <fieldset class="campo" id="campo-individual" hidden>
+          <legend class="shafarik">Completá tu nombre completo</legend>
+          <input class="input mono" id="nombre-individual" type="text" autocomplete="off" placeholder="Nombre y apellido">
         </fieldset>
 
         <div class="campo">
