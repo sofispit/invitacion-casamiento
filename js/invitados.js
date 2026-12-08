@@ -19,9 +19,9 @@ const INVITADOS = {
 
   // ---------- Familia Uriel (con aporte) ----------
   "FAM-SPITZMAUL-WALTER": { nombre: "Familia Spitzmaul",      civil: true, iglesia: false, aporte: true, individual: false },
-  "FAM-TIA-NEGRA":     { nombre: "Tía Negra",                 civil: true,  iglesia: false, aporte: true, individual: false },
+  "FAM-TIA-NEGRA":     { nombre: "Tía Negra",                 civil: true,  iglesia: false, aporte: true, individual: true },
   "FAM-RAYA":          { nombre: "Familia Raya",              civil: true,  iglesia: false, aporte: true, individual: false },
-  "FAM-TIO-POCHO":     { nombre: "Pocho Raya",                civil: true,  iglesia: false, aporte: true, individual: false },
+  "FAM-TIO-POCHO":     { nombre: "Pocho Raya",                civil: true,  iglesia: false, aporte: true, individual: true },
   "FAM-TIA-KARINA":    { nombre: "Karina Mariuz",             civil: true,  iglesia: true, aporte: false, individual: false },
   "FAM-TIA-ROSI":      { nombre: "Tía Rosi",                  civil: true,  iglesia: false, aporte: true, individual: false },
   "FAM-LEON":          { nombre: "Familia León",              civil: true,  iglesia: false, aporte: true, individual: false },
