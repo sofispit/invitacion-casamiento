@@ -80,4 +80,6 @@ const INVITADOS = {
   // ---------- Pruebas ----------
   "FAM-ANA-FACU":      { nombre: "Ana y Facu",                civil: true,  iglesia: true,  aporte: true, individual: false },
   "FAM-LIDIA-TORTOSA": { nombre: "Lidia Tortosa",             civil: true,  iglesia: true,  aporte: true, individual: true },
+  "FAM-SARAVIA":       { nombre: "Familia Saravia",           civil: true,  iglesia: true,  aporte: true, individual: false },
+  "FAM-SOPHIA-IZAGUIRRE": { nombre: "Sophia Izaguirre",       civil: true,  iglesia: true,  aporte: true, individual: true },
 };
