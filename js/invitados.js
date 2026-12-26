@@ -75,7 +75,7 @@ const INVITADOS = {
   "FAM-BUSTAMANTE":    { nombre: "Camila Bustamante",         civil: true,  iglesia: false, aporte: true, individual: true },
   "FAM-GARZIA":        { nombre: "Francisco Garzia",          civil: true,  iglesia: false, aporte: true, individual: true },
   "FAM-WAIMAN":        { nombre: "Nico Waiman",               civil: true,  iglesia: false, aporte: true, individual: true },
-  "FAM-MARAMBIO":      { nombre: "Victoria Marambio",         civil: true,  iglesia: false, aporte: true, individual: true },
+  "FAM-MARAMBIO":      { nombre: "Vicky y Bruno",             civil: true,  iglesia: false, aporte: true, individual: false },
   "FAM-MARCONI":       { nombre: "Anto y Nacho",              civil: true,  iglesia: false, aporte: true, individual: false },
   // ---------- Pruebas ----------
   "FAM-ANA-FACU":      { nombre: "Ana y Facu",                civil: true,  iglesia: true,  aporte: true, individual: false },
